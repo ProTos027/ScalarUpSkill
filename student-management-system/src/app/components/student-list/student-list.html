@@ -1,0 +1,32 @@
+<h2>Student List</h2>
+<button class="form-btn" (click)="addStudent()">Add Student</button><br>
+<div *ngIf="isLoading; else loaded">
+  <p>Loading students...</p>
+</div>
+<ng-template #loaded>
+  <div *ngIf="students.length > 0; else noStudents">
+    <div class="step" *ngFor="let student of students; let i = index">
+      <div class="step-number">{{ (i + 1).toString().padStart(2, '0') }}</div>
+      <div class="step-icon">👤</div>
+      <div class="step-content">
+        <div class="step-title">{{ student.name }}</div>
+        <div class="step-description">
+          ID: {{ student.studentId }} | Email: {{ student.email }} | Course: {{ student.course }} | Marks: {{ student.marks }} | Result: {{ student.result }}
+          <button class="action-btn edit-btn" (click)="editStudent(student.studentId)">Edit</button>
+          <button class="action-btn delete-btn" (click)="deleteStudent(student.studentId)">Delete</button>
+        </div>
+      </div>
+    </div>
+  </div>
+  <ng-template #noStudents>
+    <div class="step">
+      <div class="step-number">01</div>
+      <div class="step-icon">👤</div>
+      <div class="step-content">
+        <div class="step-title">John Doe</div>
+        <div class="step-description">ID: 1 | Email: john@example.com | Course: Mathematics | Marks: 85 | Result: Pass</div>
+      </div>
+    </div>
+    <p class="text-muted">(This is a placeholder. Real student data will appear here.)</p>
+  </ng-template>
+</ng-template>

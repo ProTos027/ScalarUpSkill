@@ -1,0 +1,309 @@
+/* You can add global styles to this file, and also import other style files */
+
+:root {
+  --primary-yellow: #FFC800;
+  --bg-dark: #000000;
+  --card-dark: #0a0a0a;
+  --text-main: #FFC800;
+  --text-muted: #B5B5B5;
+}
+
+body {
+  background-color: var(--bg-dark);
+  color: var(--text-main);
+  font-family: Inter, Poppins, Montserrat, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  color: var(--text-main);
+}
+
+p {
+  color: var(--text-muted);
+}
+
+/* Step component styles */
+.step {
+  display: flex;
+  align-items: flex-start;
+  margin-bottom: 60px;
+  transition: 0.3s ease;
+}
+
+.step:hover {
+  transform: translateY(-4px);
+}
+
+.step-number {
+  font-size: 48px;
+  font-weight: 800;
+  color: var(--primary-yellow);
+  margin-right: 20px;
+  min-width: 80px;
+  text-align: center;
+}
+
+.step-icon {
+  width: 80px;
+  height: 80px;
+  background-color: var(--card-dark);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.4);
+  margin-right: 20px;
+  color: var(--primary-yellow);
+  font-size: 32px;
+}
+
+.step-content {
+  flex: 1;
+}
+
+.step-title {
+  font-size: 24px;
+  font-weight: 600;
+  color: var(--text-main);
+  margin-bottom: 8px;
+}
+
+.step-description {
+  font-size: 16px;
+  color: var(--text-muted);
+  line-height: 1.5;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .step {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .step-number {
+    margin-bottom: 10px;
+    margin-right: 0;
+  }
+
+  .step-icon {
+    margin-bottom: 10px;
+    margin-right: 0;
+  }
+}
+
+:root {
+  --primary-yellow: #FFC800;
+  --bg-dark: #111111;
+  --card-dark: #1C1C1C;
+  --text-main: #FFFFFF;
+  --text-muted: #B5B5B5;
+}
+
+body {
+  font-family: Inter, Poppins, Montserrat, sans-serif;
+  background-color: var(--bg-dark);
+  color: var(--text-main);
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.step-card {
+  display: flex;
+  align-items: center;
+  background-color: var(--card-dark);
+  padding: 20px;
+  margin-bottom: 20px;
+  border-radius: 8px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.4);
+  transition: 0.3s ease;
+}
+
+.step-card:hover {
+  transform: translateY(-4px);
+}
+
+.step-number {
+  font-size: 48px;
+  font-weight: 800;
+  color: var(--primary-yellow);
+  margin-right: 20px;
+  min-width: 60px;
+  text-align: center;
+}
+
+.step-icon {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background-color: var(--card-dark);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 20px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.4);
+}
+
+.step-content h3 {
+  margin: 0 0 10px 0;
+  font-weight: 600;
+  color: var(--text-main);
+}
+
+.step-content p {
+  margin: 0;
+  color: var(--text-muted);
+  font-size: 14px;
+}
+
+.btn {
+  background-color: var(--primary-yellow);
+  color: var(--bg-dark);
+  border: none;
+  padding: 10px 15px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.btn:hover {
+  background-color: #e6b800;
+}
+
+.btn-warning {
+  background-color: var(--primary-yellow);
+  color: var(--bg-dark);
+}
+
+.btn-danger {
+  background-color: #dc3545;
+  color: white;
+}
+
+.btn-secondary {
+  background-color: var(--text-muted);
+  color: var(--bg-dark);
+}
+
+.form-control {
+  background-color: var(--card-dark);
+  color: var(--text-main);
+  border: 1px solid var(--text-muted);
+}
+
+.form-control:focus {
+  border-color: var(--primary-yellow);
+  box-shadow: 0 0 0 0.2rem rgba(255, 200, 0, 0.25);
+}
+
+.invalid-feedback {
+  color: #dc3545;
+}
+
+@media (max-width: 768px) {
+  .step-card {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .step-number {
+    margin-bottom: 10px;
+    margin-right: 0;
+  }
+
+  .step-icon {
+    margin-bottom: 10px;
+    margin-right: 0;
+  }
+}
+
+:root {
+  --primary-yellow: #FFC800;
+  --bg-dark: #111111;
+  --card-dark: #1C1C1C;
+  --text-main: #FFFFFF;
+  --text-muted: #B5B5B5;
+}
+
+body {
+  font-family: Inter, Poppins, Montserrat, sans-serif;
+  background-color: var(--bg-dark);
+  color: var(--text-main);
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  background-color: var(--bg-dark);
+  color: var(--text-main);
+}
+
+/* Override Bootstrap styles for dark theme */
+.table {
+  background-color: var(--card-dark);
+  color: var(--text-main);
+}
+
+.table th {
+  background-color: var(--card-dark);
+  color: var(--text-main);
+  border-color: var(--text-muted);
+}
+
+.table td {
+  border-color: var(--text-muted);
+}
+
+.btn-primary {
+  background-color: var(--primary-yellow);
+  border-color: var(--primary-yellow);
+  color: var(--bg-dark);
+}
+
+.btn-primary:hover {
+  background-color: #e6b800;
+  border-color: #e6b800;
+}
+
+.btn-warning {
+  background-color: var(--primary-yellow);
+  border-color: var(--primary-yellow);
+  color: var(--bg-dark);
+}
+
+.btn-danger {
+  background-color: #ff4444;
+  border-color: #ff4444;
+}
+
+.btn-secondary {
+  background-color: var(--text-muted);
+  border-color: var(--text-muted);
+  color: var(--bg-dark);
+}
+
+.form-control {
+  background-color: var(--card-dark);
+  color: var(--text-main);
+  border-color: var(--text-muted);
+}
+
+.form-control:focus {
+  background-color: var(--card-dark);
+  color: var(--text-main);
+  border-color: var(--primary-yellow);
+  box-shadow: 0 0 0 0.2rem rgba(255, 200, 0, 0.25);
+}
+
+.text-muted {
+  color: var(--text-muted) !important;
+}
